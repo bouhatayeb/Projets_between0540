@@ -1,0 +1,6 @@
+{
+  "name": "سبحة الذهب",
+  "description": "مسبحة إلكترونية فاخرة باللون الذهبي مع أشكال وأحجام وأنواع متعددة من الخرزات وتجربة تسبيح تفاعلية بصوت وفيزياء واقعية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

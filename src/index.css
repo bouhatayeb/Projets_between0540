@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Amiri', Georgia, serif;
+    --font-sans: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: #0d0b08;
+    color: #f3ead3;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    font-family: inherit;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-numeric {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Gentle velvet surface texture using subtle CSS gradients */
+.velvet-obsidian {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(212, 175, 55, 0.08) 0%, rgba(24, 20, 14, 0.45) 45%, rgba(10, 9, 7, 1) 100%),
+    #0d0b08;
+}
+
+.velvet-emerald {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(212, 175, 55, 0.09) 0%, rgba(13, 38, 29, 0.55) 48%, rgba(6, 18, 13, 1) 100%),
+    #081811;
+}
+
+.velvet-ivory {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(255, 252, 244, 0.95) 0%, rgba(241, 234, 218, 0.85) 55%, rgba(226, 216, 194, 1) 100%),
+    #efe8d8;
+}
+
+/* Subtle gold hairline text shimmer for celebration toast */
+@keyframes gold-glint {
+  0% {
+    background-position: -180% 0;
+  }
+  100% {
+    background-position: 180% 0;
+  }
+}
+
+.gold-title {
+  background: linear-gradient(120deg, #b88a2e 0%, #f7e695 45%, #d4af37 65%, #9c721f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-title-dark {
+  background: linear-gradient(120deg, #6e4e11 0%, #9f751d 45%, #b58724 65%, #5b3e0a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Soft focus rings */
+:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 2px;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
